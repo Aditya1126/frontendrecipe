@@ -1,0 +1,69 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  padding: 24px 0;
+}
+
+.loadingContainer,
+.errorContainer,
+.emptyContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.loadingContainer p {
+  margin-top: 16px;
+  font-size: 16px;
+  color: #6b7280;
+}
+
+.errorContainer {
+  color: #ef4444;
+}
+
+.errorIcon,
+.emptyIcon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.errorContainer h3,
+.emptyContainer h3 {
+  font-size: 24px;
+  margin: 8px 0;
+}
+
+.errorContainer p,
+.emptyContainer p {
+  font-size: 16px;
+  color: #6b7280;
+  margin-top: 8px;
+}
+
+/* Responsive grid */
+@media (max-width: 1280px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 16px 0;
+  }
+}

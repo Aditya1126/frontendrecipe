@@ -1,0 +1,49 @@
+.page {
+  padding: 24px 0;
+}
+
+.backButton {
+  margin-bottom: 24px;
+}
+
+.loadingContainer,
+.errorContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.loadingContainer p {
+  margin-top: 16px;
+  font-size: 16px;
+  color: #6b7280;
+}
+
+.errorContainer {
+  gap: 16px;
+}
+
+.errorIcon {
+  font-size: 64px;
+}
+
+.errorContainer h2 {
+  font-size: 24px;
+  color: #1f2937;
+  margin: 0;
+}
+
+.errorContainer p {
+  font-size: 16px;
+  color: #6b7280;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 16px 0;
+  }
+}
